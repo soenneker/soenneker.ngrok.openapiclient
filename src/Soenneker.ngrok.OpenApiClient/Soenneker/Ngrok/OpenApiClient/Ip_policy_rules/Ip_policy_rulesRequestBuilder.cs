@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policy_rules
         {
         }
         /// <summary>
-        /// List all IP policy rules on this account
+        /// List all IP policy rules on this account**Required scopes:** `ip-policies:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyRuleList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policy_rules
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyRuleList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyRuleList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new IP policy rule attached to an IP Policy.
+        /// Create a new IP policy rule attached to an IP Policy.**Required scopes:** `ip-policies:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyRule"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policy_rules
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyRule>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyRule.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all IP policy rules on this account
+        /// List all IP policy rules on this account**Required scopes:** `ip-policies:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policy_rules
             return requestInfo;
         }
         /// <summary>
-        /// Create a new IP policy rule attached to an IP Policy.
+        /// Create a new IP policy rule attached to an IP Policy.**Required scopes:** `ip-policies:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policy_rules
             return new global::Soenneker.Ngrok.OpenApiClient.Ip_policy_rules.Ip_policy_rulesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all IP policy rules on this account
+        /// List all IP policy rules on this account**Required scopes:** `ip-policies:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Ip_policy_rulesRequestBuilderGetQueryParameters 

@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys
         {
         }
         /// <summary>
-        /// List all API keys owned by this account
+        /// List all API keys owned by this account**Required scopes:** `api-keys:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ApiKeyList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all API keys owned by this account
+        /// List all API keys owned by this account**Required scopes:** `api-keys:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys
             return new global::Soenneker.Ngrok.OpenApiClient.Api_keys.Api_keysRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all API keys owned by this account
+        /// List all API keys owned by this account**Required scopes:** `api-keys:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Api_keysRequestBuilderGetQueryParameters 

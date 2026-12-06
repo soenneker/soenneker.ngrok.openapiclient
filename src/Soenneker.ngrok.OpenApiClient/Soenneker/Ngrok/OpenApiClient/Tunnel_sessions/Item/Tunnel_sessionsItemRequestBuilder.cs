@@ -52,7 +52,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions.Item
         {
         }
         /// <summary>
-        /// Get the detailed status of a tunnel session by ID
+        /// Get the detailed status of a tunnel session by ID**Required scopes:** `tunnel-sessions:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TunnelSession"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -75,7 +75,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TunnelSession>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TunnelSession.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the detailed status of a tunnel session by ID
+        /// Get the detailed status of a tunnel session by ID**Required scopes:** `tunnel-sessions:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

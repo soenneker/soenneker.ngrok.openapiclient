@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tls_certificates.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TlsCertificate>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TlsCertificate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of a TLS Certificate by ID
+        /// Update attributes of a TLS Certificate by ID**Required scopes:** `tls-certificates:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TlsCertificate"/></returns>
         /// <param name="body">The request body</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tls_certificates.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of a TLS Certificate by ID
+        /// Update attributes of a TLS Certificate by ID**Required scopes:** `tls-certificates:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

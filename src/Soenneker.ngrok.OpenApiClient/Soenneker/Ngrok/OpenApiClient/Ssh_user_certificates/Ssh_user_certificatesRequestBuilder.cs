@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_user_certificates
         {
         }
         /// <summary>
-        /// List all SSH User Certificates issued on this account
+        /// List all SSH User Certificates issued on this account**Required scopes:** `ssh-user-certificates:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshUserCertificateList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_user_certificates
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshUserCertificateList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshUserCertificateList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new SSH User Certificate
+        /// Create a new SSH User Certificate**Required scopes:** `ssh-user-certificates:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshUserCertificate"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_user_certificates
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshUserCertificate>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshUserCertificate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all SSH User Certificates issued on this account
+        /// List all SSH User Certificates issued on this account**Required scopes:** `ssh-user-certificates:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_user_certificates
             return requestInfo;
         }
         /// <summary>
-        /// Create a new SSH User Certificate
+        /// Create a new SSH User Certificate**Required scopes:** `ssh-user-certificates:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_user_certificates
             return new global::Soenneker.Ngrok.OpenApiClient.Ssh_user_certificates.Ssh_user_certificatesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all SSH User Certificates issued on this account
+        /// List all SSH User Certificates issued on this account**Required scopes:** `ssh-user-certificates:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Ssh_user_certificatesRequestBuilderGetQueryParameters 

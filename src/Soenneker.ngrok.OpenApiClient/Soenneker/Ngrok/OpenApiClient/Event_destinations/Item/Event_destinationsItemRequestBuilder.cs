@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations.Item
         {
         }
         /// <summary>
-        /// Delete an Event Destination. If the Event Destination is still referenced by an Event Subscription.
+        /// Delete an Event Destination. If the Event Destination is still referenced by an Event Subscription.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get detailed information about an Event Destination by ID.
+        /// Get detailed information about an Event Destination by ID.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of an Event Destination.
+        /// Update attributes of an Event Destination.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an Event Destination. If the Event Destination is still referenced by an Event Subscription.
+        /// Delete an Event Destination. If the Event Destination is still referenced by an Event Subscription.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -123,7 +123,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get detailed information about an Event Destination by ID.
+        /// Get detailed information about an Event Destination by ID.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of an Event Destination.
+        /// Update attributes of an Event Destination.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

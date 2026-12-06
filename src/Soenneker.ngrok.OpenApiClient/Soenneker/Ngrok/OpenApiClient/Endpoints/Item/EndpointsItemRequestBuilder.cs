@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints.Item
         {
         }
         /// <summary>
-        /// Delete an Endpoint by ID, currently available only for Cloud Endpoints
+        /// Delete an Endpoint by ID, currently available only for Cloud Endpoints**Required scopes:** `endpoints:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the status of an endpoint by ID
+        /// Get the status of an endpoint by ID**Required scopes:** `endpoints:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an Endpoint by ID, currently available only for Cloud Endpoints
+        /// Update an Endpoint by ID, currently available only for Cloud Endpoints**Required scopes:** `endpoints:write`, and `domains:write` when ngrok must reserve a new domain for a public HTTP, HTTPS, or TLS endpoint, because no domain or wildcard reservation on the account covers the hostname
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an Endpoint by ID, currently available only for Cloud Endpoints
+        /// Delete an Endpoint by ID, currently available only for Cloud Endpoints**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -123,7 +123,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get the status of an endpoint by ID
+        /// Get the status of an endpoint by ID**Required scopes:** `endpoints:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an Endpoint by ID, currently available only for Cloud Endpoints
+        /// Update an Endpoint by ID, currently available only for Cloud Endpoints**Required scopes:** `endpoints:write`, and `domains:write` when ngrok must reserve a new domain for a public HTTP, HTTPS, or TLS endpoint, because no domain or wildcard reservation on the account covers the hostname
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

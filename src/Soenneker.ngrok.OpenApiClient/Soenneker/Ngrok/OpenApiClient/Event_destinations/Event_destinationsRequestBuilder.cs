@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations
         {
         }
         /// <summary>
-        /// List all Event Destinations on this account.
+        /// List all Event Destinations on this account.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventDestinationList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventDestinationList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventDestinationList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new Event Destination. It will not apply to anything until it is associated with an Event Subscription.
+        /// Create a new Event Destination. It will not apply to anything until it is associated with an Event Subscription.**Required scopes:** `events:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventDestination.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all Event Destinations on this account.
+        /// List all Event Destinations on this account.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Event Destination. It will not apply to anything until it is associated with an Event Subscription.
+        /// Create a new Event Destination. It will not apply to anything until it is associated with an Event Subscription.**Required scopes:** `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_destinations
             return new global::Soenneker.Ngrok.OpenApiClient.Event_destinations.Event_destinationsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all Event Destinations on this account.
+        /// List all Event Destinations on this account.**Required scopes:** `events:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Event_destinationsRequestBuilderGetQueryParameters 

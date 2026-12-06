@@ -40,7 +40,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens.Item
         {
         }
         /// <summary>
-        /// Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request.
+        /// Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request.**Required scopes:** `credentials:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -62,7 +62,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get an access token by ID.
+        /// Get an access token by ID.**Required scopes:** `credentials:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -85,7 +85,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update the description or scopes of an access token by ID.
+        /// Update the description or scopes of an access token by ID.**Required scopes:** `credentials:read`, `credentials:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken"/></returns>
         /// <param name="body">The request body</param>
@@ -110,7 +110,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request.
+        /// Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request.**Required scopes:** `credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -129,7 +129,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get an access token by ID.
+        /// Get an access token by ID.**Required scopes:** `credentials:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -148,7 +148,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update the description or scopes of an access token by ID.
+        /// Update the description or scopes of an access token by ID.**Required scopes:** `credentials:read`, `credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Edges.Https.Item.Routes
         {
         }
         /// <summary>
-        /// Create an HTTPS Edge Route
+        /// Create an HTTPS Edge Route**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.HttpsEdgeRoute"/></returns>
         /// <param name="body">The request body</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Edges.Https.Item.Routes
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.HttpsEdgeRoute>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.HttpsEdgeRoute.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create an HTTPS Edge Route
+        /// Create an HTTPS Edge Route**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

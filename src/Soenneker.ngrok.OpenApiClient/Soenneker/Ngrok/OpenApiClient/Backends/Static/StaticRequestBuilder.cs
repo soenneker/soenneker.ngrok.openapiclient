@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Static
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.StaticBackendList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.StaticBackendList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new static backend
+        /// Create a new static backend**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.StaticBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Static
             return requestInfo;
         }
         /// <summary>
-        /// Create a new static backend
+        /// Create a new static backend**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

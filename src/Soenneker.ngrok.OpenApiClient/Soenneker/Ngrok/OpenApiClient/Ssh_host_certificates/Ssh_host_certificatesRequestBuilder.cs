@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates
         {
         }
         /// <summary>
-        /// List all SSH Host Certificates issued on this account
+        /// List all SSH Host Certificates issued on this account**Required scopes:** `ssh-host-certificates:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificateList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificateList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificateList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new SSH Host Certificate
+        /// Create a new SSH Host Certificate**Required scopes:** `ssh-host-certificates:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all SSH Host Certificates issued on this account
+        /// List all SSH Host Certificates issued on this account**Required scopes:** `ssh-host-certificates:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates
             return requestInfo;
         }
         /// <summary>
-        /// Create a new SSH Host Certificate
+        /// Create a new SSH Host Certificate**Required scopes:** `ssh-host-certificates:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates
             return new global::Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Ssh_host_certificatesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all SSH Host Certificates issued on this account
+        /// List all SSH Host Certificates issued on this account**Required scopes:** `ssh-host-certificates:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Ssh_host_certificatesRequestBuilderGetQueryParameters 

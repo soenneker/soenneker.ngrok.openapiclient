@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials
         {
         }
         /// <summary>
-        /// List all ssh credentials on this account
+        /// List all ssh credentials on this account**Required scopes:** `ssh-credentials:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshCredentialList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshCredentialList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshCredentialList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new ssh_credential from an uploaded public SSH key. This ssh credential can be used to start new tunnels via ngrok&apos;s SSH gateway.
+        /// Create a new ssh_credential from an uploaded public SSH key. This ssh credential can be used to start new tunnels via ngrok&apos;s SSH gateway.**Required scopes:** `ssh-credentials:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all ssh credentials on this account
+        /// List all ssh credentials on this account**Required scopes:** `ssh-credentials:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials
             return requestInfo;
         }
         /// <summary>
-        /// Create a new ssh_credential from an uploaded public SSH key. This ssh credential can be used to start new tunnels via ngrok&apos;s SSH gateway.
+        /// Create a new ssh_credential from an uploaded public SSH key. This ssh credential can be used to start new tunnels via ngrok&apos;s SSH gateway.**Required scopes:** `ssh-credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials
             return new global::Soenneker.Ngrok.OpenApiClient.Ssh_credentials.Ssh_credentialsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all ssh credentials on this account
+        /// List all ssh credentials on this account**Required scopes:** `ssh-credentials:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Ssh_credentialsRequestBuilderGetQueryParameters 

@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Sessions.Item
         {
         }
         /// <summary>
-        /// Delete an application session by ID.
+        /// Delete an application session by ID.**Required scopes:** `app-sessions:read`, `app-sessions:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Sessions.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get an application session by ID.
+        /// Get an application session by ID.**Required scopes:** `app-sessions:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ApplicationSession"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Sessions.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ApplicationSession>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ApplicationSession.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an application session by ID.
+        /// Delete an application session by ID.**Required scopes:** `app-sessions:read`, `app-sessions:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -98,7 +98,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Sessions.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get an application session by ID.
+        /// Get an application session by ID.**Required scopes:** `app-sessions:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

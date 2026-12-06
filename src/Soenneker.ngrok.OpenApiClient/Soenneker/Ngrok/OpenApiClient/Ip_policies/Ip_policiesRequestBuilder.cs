@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policies
         {
         }
         /// <summary>
-        /// List all IP policies on this account
+        /// List all IP policies on this account**Required scopes:** `ip-policies:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policies
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicyList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new IP policy. It will not apply to any traffic until you associate to a traffic source via an endpoint configuration or IP restriction.
+        /// Create a new IP policy. It will not apply to any traffic until you associate to a traffic source via an endpoint configuration or IP restriction.**Required scopes:** `ip-policies:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicy"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policies
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicy>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpPolicy.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all IP policies on this account
+        /// List all IP policies on this account**Required scopes:** `ip-policies:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policies
             return requestInfo;
         }
         /// <summary>
-        /// Create a new IP policy. It will not apply to any traffic until you associate to a traffic source via an endpoint configuration or IP restriction.
+        /// Create a new IP policy. It will not apply to any traffic until you associate to a traffic source via an endpoint configuration or IP restriction.**Required scopes:** `ip-policies:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_policies
             return new global::Soenneker.Ngrok.OpenApiClient.Ip_policies.Ip_policiesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all IP policies on this account
+        /// List all IP policies on this account**Required scopes:** `ip-policies:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Ip_policiesRequestBuilderGetQueryParameters 

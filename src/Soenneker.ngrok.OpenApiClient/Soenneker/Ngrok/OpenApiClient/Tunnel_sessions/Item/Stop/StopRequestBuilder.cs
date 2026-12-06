@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions.Item.Stop
         {
         }
         /// <summary>
-        /// Issues a command instructing the ngrok agent that started this tunnel session to exit.
+        /// Issues a command instructing the ngrok agent that started this tunnel session to exit.**Required scopes:** `tunnel-sessions:manage`, `tunnel-sessions:read`
         /// </summary>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -58,7 +58,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions.Item.Stop
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Issues a command instructing the ngrok agent that started this tunnel session to exit.
+        /// Issues a command instructing the ngrok agent that started this tunnel session to exit.**Required scopes:** `tunnel-sessions:manage`, `tunnel-sessions:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

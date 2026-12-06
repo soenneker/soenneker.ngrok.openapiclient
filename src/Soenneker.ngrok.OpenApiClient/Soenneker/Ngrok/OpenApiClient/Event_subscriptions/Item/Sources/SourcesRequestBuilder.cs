@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item.Sources
         {
         }
         /// <summary>
-        /// List the types for which this event subscription will trigger
+        /// List the types for which this event subscription will trigger**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventSourceList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item.Sources
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventSourceList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventSourceList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add an additional type for which this event subscription will trigger
+        /// Add an additional type for which this event subscription will trigger**Required scopes:** `events:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventSource"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item.Sources
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventSource>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventSource.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List the types for which this event subscription will trigger
+        /// List the types for which this event subscription will trigger**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item.Sources
             return requestInfo;
         }
         /// <summary>
-        /// Add an additional type for which this event subscription will trigger
+        /// Add an additional type for which this event subscription will trigger**Required scopes:** `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

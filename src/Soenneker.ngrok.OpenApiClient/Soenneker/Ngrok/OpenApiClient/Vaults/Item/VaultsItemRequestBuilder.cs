@@ -40,7 +40,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults.Item
         {
         }
         /// <summary>
-        /// Delete a Vault
+        /// Delete a Vault**Required scopes:** `vaults:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -85,7 +85,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Vault>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Vault.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an existing Vault by ID
+        /// Update an existing Vault by ID**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Vault"/></returns>
         /// <param name="body">The request body</param>
@@ -110,7 +110,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Vault>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Vault.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a Vault
+        /// Delete a Vault**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -148,7 +148,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an existing Vault by ID
+        /// Update an existing Vault by ID**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults
         {
         }
         /// <summary>
-        /// List all Vaults owned by account
+        /// List all Vaults owned by account**Required scopes:** `vaults:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.VaultList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.VaultList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.VaultList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new Vault
+        /// Create a new Vault**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Vault"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Vault>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Vault.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all Vaults owned by account
+        /// List all Vaults owned by account**Required scopes:** `vaults:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Vault
+        /// Create a new Vault**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vaults
             return new global::Soenneker.Ngrok.OpenApiClient.Vaults.VaultsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all Vaults owned by account
+        /// List all Vaults owned by account**Required scopes:** `vaults:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class VaultsRequestBuilderGetQueryParameters 

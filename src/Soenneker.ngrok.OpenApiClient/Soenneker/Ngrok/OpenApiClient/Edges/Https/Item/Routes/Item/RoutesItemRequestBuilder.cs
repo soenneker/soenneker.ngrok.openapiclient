@@ -112,7 +112,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Edges.Https.Item.Routes.Item
         {
         }
         /// <summary>
-        /// Delete an HTTPS Edge Route by ID
+        /// Delete an HTTPS Edge Route by ID**Required scopes:** `endpoints:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -182,7 +182,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Edges.Https.Item.Routes.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.HttpsEdgeRoute>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.HttpsEdgeRoute.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an HTTPS Edge Route by ID
+        /// Delete an HTTPS Edge Route by ID**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

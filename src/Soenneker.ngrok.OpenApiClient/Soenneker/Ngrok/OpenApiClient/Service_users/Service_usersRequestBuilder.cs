@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Service_users
         {
         }
         /// <summary>
-        /// List all service users in this account.
+        /// List all service users in this account.**Required scopes:** `service-users:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ServiceUserList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Service_users
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ServiceUserList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ServiceUserList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new service user
+        /// Create a new service user**Required scopes:** `service-users:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ServiceUser"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Service_users
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ServiceUser>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ServiceUser.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all service users in this account.
+        /// List all service users in this account.**Required scopes:** `service-users:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Service_users
             return requestInfo;
         }
         /// <summary>
-        /// Create a new service user
+        /// Create a new service user**Required scopes:** `service-users:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Service_users
             return new global::Soenneker.Ngrok.OpenApiClient.Service_users.Service_usersRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all service users in this account.
+        /// List all service users in this account.**Required scopes:** `service-users:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Service_usersRequestBuilderGetQueryParameters 

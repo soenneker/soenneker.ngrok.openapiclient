@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Users.Item
         {
         }
         /// <summary>
-        /// Delete an application user by ID.
+        /// Delete an application user by ID.**Required scopes:** `app-users:read`, `app-users:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Users.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get an application user by ID.
+        /// Get an application user by ID.**Required scopes:** `app-users:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ApplicationUser"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Users.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ApplicationUser>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ApplicationUser.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an application user by ID.
+        /// Delete an application user by ID.**Required scopes:** `app-users:read`, `app-users:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -98,7 +98,7 @@ namespace Soenneker.Ngrok.OpenApiClient.App.Users.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get an application user by ID.
+        /// Get an application user by ID.**Required scopes:** `app-users:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

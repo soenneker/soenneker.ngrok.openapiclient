@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities
         {
         }
         /// <summary>
-        /// List all Certificate Authority on this account
+        /// List all Certificate Authority on this account**Required scopes:** `certificate-authorities:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthorityList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthorityList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthorityList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Upload a new Certificate Authority
+        /// Upload a new Certificate Authority**Required scopes:** `certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all Certificate Authority on this account
+        /// List all Certificate Authority on this account**Required scopes:** `certificate-authorities:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities
             return requestInfo;
         }
         /// <summary>
-        /// Upload a new Certificate Authority
+        /// Upload a new Certificate Authority**Required scopes:** `certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities
             return new global::Soenneker.Ngrok.OpenApiClient.Certificate_authorities.Certificate_authoritiesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all Certificate Authority on this account
+        /// List all Certificate Authority on this account**Required scopes:** `certificate-authorities:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Certificate_authoritiesRequestBuilderGetQueryParameters 

@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys.Item
         {
         }
         /// <summary>
-        /// Delete an API key by ID
+        /// Delete an API key by ID**Required scopes:** `api-keys:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of an API key by ID.
+        /// Update attributes of an API key by ID.**Required scopes:** `api-keys:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ApiKey.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an API key by ID
+        /// Delete an API key by ID**Required scopes:** `api-keys:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Api_keys.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of an API key by ID.
+        /// Update attributes of an API key by ID.**Required scopes:** `api-keys:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

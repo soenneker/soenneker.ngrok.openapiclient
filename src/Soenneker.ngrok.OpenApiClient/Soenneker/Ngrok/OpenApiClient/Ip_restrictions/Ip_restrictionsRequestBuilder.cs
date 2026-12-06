@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpRestrictionList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpRestrictionList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new IP restriction
+        /// Create a new IP restriction**Required scopes:** `ip-restrictions:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction"/></returns>
         /// <param name="body">The request body</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions
             return requestInfo;
         }
         /// <summary>
-        /// Create a new IP restriction
+        /// Create a new IP restriction**Required scopes:** `ip-restrictions:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

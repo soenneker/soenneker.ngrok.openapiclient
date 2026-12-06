@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions.Item
         {
         }
         /// <summary>
-        /// Delete an IP restriction
+        /// Delete an IP restriction**Required scopes:** `ip-restrictions:read`, `ip-restrictions:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get detailed information about an IP restriction
+        /// Get detailed information about an IP restriction**Required scopes:** `ip-restrictions:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of an IP restriction by ID
+        /// Update attributes of an IP restriction by ID**Required scopes:** `ip-restrictions:read`, `ip-restrictions:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.IpRestriction.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an IP restriction
+        /// Delete an IP restriction**Required scopes:** `ip-restrictions:read`, `ip-restrictions:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -123,7 +123,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get detailed information about an IP restriction
+        /// Get detailed information about an IP restriction**Required scopes:** `ip-restrictions:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ip_restrictions.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of an IP restriction by ID
+        /// Update attributes of an IP restriction by ID**Required scopes:** `ip-restrictions:read`, `ip-restrictions:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

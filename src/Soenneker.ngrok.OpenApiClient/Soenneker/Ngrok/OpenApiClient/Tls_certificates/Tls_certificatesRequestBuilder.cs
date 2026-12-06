@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tls_certificates
         {
         }
         /// <summary>
-        /// List all TLS certificates on this account
+        /// List all TLS certificates on this account**Required scopes:** `tls-certificates:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TlsCertificateList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tls_certificates
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TlsCertificate>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TlsCertificate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all TLS certificates on this account
+        /// List all TLS certificates on this account**Required scopes:** `tls-certificates:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tls_certificates
             return new global::Soenneker.Ngrok.OpenApiClient.Tls_certificates.Tls_certificatesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all TLS certificates on this account
+        /// List all TLS certificates on this account**Required scopes:** `tls-certificates:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Tls_certificatesRequestBuilderGetQueryParameters 

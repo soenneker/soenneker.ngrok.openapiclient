@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group
         {
         }
         /// <summary>
-        /// List all TunnelGroup backends on this account
+        /// List all TunnelGroup backends on this account**Required scopes:** `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackendList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackendList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackendList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new TunnelGroup backend
+        /// Create a new TunnelGroup backend**Required scopes:** `endpoints:write`, `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all TunnelGroup backends on this account
+        /// List all TunnelGroup backends on this account**Required scopes:** `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group
             return requestInfo;
         }
         /// <summary>
-        /// Create a new TunnelGroup backend
+        /// Create a new TunnelGroup backend**Required scopes:** `endpoints:write`, `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group
             return new global::Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Tunnel_groupRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all TunnelGroup backends on this account
+        /// List all TunnelGroup backends on this account**Required scopes:** `tunnels:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Tunnel_groupRequestBuilderGetQueryParameters 

@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Item
         {
         }
         /// <summary>
-        /// Delete a TunnelGroup backend by ID.
+        /// Delete a TunnelGroup backend by ID.**Required scopes:** `endpoints:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get detailed information about a TunnelGroup backend by ID
+        /// Get detailed information about a TunnelGroup backend by ID**Required scopes:** `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update TunnelGroup backend by ID
+        /// Update TunnelGroup backend by ID**Required scopes:** `endpoints:write`, `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TunnelGroupBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a TunnelGroup backend by ID.
+        /// Delete a TunnelGroup backend by ID.**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -123,7 +123,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get detailed information about a TunnelGroup backend by ID
+        /// Get detailed information about a TunnelGroup backend by ID**Required scopes:** `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Tunnel_group.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update TunnelGroup backend by ID
+        /// Update TunnelGroup backend by ID**Required scopes:** `endpoints:write`, `tunnels:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

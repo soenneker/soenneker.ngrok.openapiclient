@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Http_response
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.HttpResponseBackendList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.HttpResponseBackendList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create
+        /// **Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.HttpResponseBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Http_response
             return requestInfo;
         }
         /// <summary>
-        /// Create
+        /// **Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

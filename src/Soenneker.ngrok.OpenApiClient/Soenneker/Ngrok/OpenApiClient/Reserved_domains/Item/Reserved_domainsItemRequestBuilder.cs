@@ -46,7 +46,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item
         {
         }
         /// <summary>
-        /// Delete a reserved domain.
+        /// Delete a reserved domain.**Required scopes:** `domains:read`, `domains:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -68,7 +68,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the details of a reserved domain.
+        /// Get the details of a reserved domain.**Required scopes:** `domains:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -91,7 +91,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update the attributes of a reserved domain.
+        /// Update the attributes of a reserved domain.**Required scopes:** `domains:read`, `domains:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain"/></returns>
         /// <param name="body">The request body</param>
@@ -116,7 +116,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a reserved domain.
+        /// Delete a reserved domain.**Required scopes:** `domains:read`, `domains:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -135,7 +135,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get the details of a reserved domain.
+        /// Get the details of a reserved domain.**Required scopes:** `domains:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -154,7 +154,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update the attributes of a reserved domain.
+        /// Update the attributes of a reserved domain.**Required scopes:** `domains:read`, `domains:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

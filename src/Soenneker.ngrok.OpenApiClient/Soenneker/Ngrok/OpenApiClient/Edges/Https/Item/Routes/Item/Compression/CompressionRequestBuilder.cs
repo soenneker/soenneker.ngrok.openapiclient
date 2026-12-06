@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Edges.Https.Item.Routes.Item.Compression
         {
         }
         /// <summary>
-        /// Delete
+        /// **Required scopes:** `endpoints:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Edges.Https.Item.Routes.Item.Compression
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EndpointCompression>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EndpointCompression.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete
+        /// **Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

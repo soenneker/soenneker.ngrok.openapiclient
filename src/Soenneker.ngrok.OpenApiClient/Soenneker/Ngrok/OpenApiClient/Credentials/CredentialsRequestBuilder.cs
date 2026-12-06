@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials
         {
         }
         /// <summary>
-        /// List all tunnel authtoken credentials on this account
+        /// List all tunnel authtoken credentials on this account**Required scopes:** `credentials:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.CredentialList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Credential>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Credential.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all tunnel authtoken credentials on this account
+        /// List all tunnel authtoken credentials on this account**Required scopes:** `credentials:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials
             return new global::Soenneker.Ngrok.OpenApiClient.Credentials.CredentialsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all tunnel authtoken credentials on this account
+        /// List all tunnel authtoken credentials on this account**Required scopes:** `credentials:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CredentialsRequestBuilderGetQueryParameters 

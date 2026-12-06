@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens
         {
         }
         /// <summary>
-        /// List all access tokens for this account
+        /// List all access tokens for this account**Required scopes:** `credentials:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessTokenList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessTokenList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessTokenList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new access token. The token value is returned only in this response and can&apos;t be retrieved later. If you lose it, create a new token.
+        /// Create a new access token. The token value is returned only in this response and can&apos;t be retrieved later. If you lose it, create a new token.**Required scopes:** `credentials:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.PersonalAccessToken.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all access tokens for this account
+        /// List all access tokens for this account**Required scopes:** `credentials:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens
             return requestInfo;
         }
         /// <summary>
-        /// Create a new access token. The token value is returned only in this response and can&apos;t be retrieved later. If you lose it, create a new token.
+        /// Create a new access token. The token value is returned only in this response and can&apos;t be retrieved later. If you lose it, create a new token.**Required scopes:** `credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Access_tokens
             return new global::Soenneker.Ngrok.OpenApiClient.Access_tokens.Access_tokensRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all access tokens for this account
+        /// List all access tokens for this account**Required scopes:** `credentials:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Access_tokensRequestBuilderGetQueryParameters 

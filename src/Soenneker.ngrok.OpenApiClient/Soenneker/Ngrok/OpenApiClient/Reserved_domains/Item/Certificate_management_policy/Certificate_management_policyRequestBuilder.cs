@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item.Certificate_manage
         {
         }
         /// <summary>
-        /// Detach the certificate management policy attached to a reserved domain.
+        /// Detach the certificate management policy attached to a reserved domain.**Required scopes:** `domains:read`, `domains:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains.Item.Certificate_manage
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Detach the certificate management policy attached to a reserved domain.
+        /// Detach the certificate management policy attached to a reserved domain.**Required scopes:** `domains:read`, `domains:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

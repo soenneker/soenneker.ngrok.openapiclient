@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vault_secrets
         {
         }
         /// <summary>
-        /// List all Secrets owned by account
+        /// List all Secrets owned by account**Required scopes:** `vaults:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SecretList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vault_secrets
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SecretList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SecretList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new Secret
+        /// Create a new Secret**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Secret"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vault_secrets
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Secret>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Secret.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all Secrets owned by account
+        /// List all Secrets owned by account**Required scopes:** `vaults:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vault_secrets
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Secret
+        /// Create a new Secret**Required scopes:** `vaults:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Vault_secrets
             return new global::Soenneker.Ngrok.OpenApiClient.Vault_secrets.Vault_secretsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all Secrets owned by account
+        /// List all Secrets owned by account**Required scopes:** `vaults:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Vault_secretsRequestBuilderGetQueryParameters 

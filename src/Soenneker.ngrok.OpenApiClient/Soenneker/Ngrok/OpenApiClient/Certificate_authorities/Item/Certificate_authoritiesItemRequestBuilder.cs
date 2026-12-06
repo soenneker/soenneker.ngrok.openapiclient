@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities.Item
         {
         }
         /// <summary>
-        /// Delete a Certificate Authority
+        /// Delete a Certificate Authority**Required scopes:** `certificate-authorities:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of a Certificate Authority by ID
+        /// Update attributes of a Certificate Authority by ID**Required scopes:** `certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.CertificateAuthority.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a Certificate Authority
+        /// Delete a Certificate Authority**Required scopes:** `certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Certificate_authorities.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of a Certificate Authority by ID
+        /// Update attributes of a Certificate Authority by ID**Required scopes:** `certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

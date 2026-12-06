@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials.Item
         {
         }
         /// <summary>
-        /// Delete a tunnel authtoken credential by ID
+        /// Delete a tunnel authtoken credential by ID**Required scopes:** `credentials:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Credential>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Credential.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of an tunnel authtoken credential by ID
+        /// Update attributes of an tunnel authtoken credential by ID**Required scopes:** `credentials:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Credential"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Credential>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Credential.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a tunnel authtoken credential by ID
+        /// Delete a tunnel authtoken credential by ID**Required scopes:** `credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Credentials.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of an tunnel authtoken credential by ID
+        /// Update attributes of an tunnel authtoken credential by ID**Required scopes:** `credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

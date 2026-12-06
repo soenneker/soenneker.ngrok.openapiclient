@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials.Item
         {
         }
         /// <summary>
-        /// Delete an ssh_credential by ID
+        /// Delete an ssh_credential by ID**Required scopes:** `ssh-credentials:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of an ssh_credential by ID
+        /// Update attributes of an ssh_credential by ID**Required scopes:** `ssh-credentials:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshCredential.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an ssh_credential by ID
+        /// Delete an ssh_credential by ID**Required scopes:** `ssh-credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_credentials.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of an ssh_credential by ID
+        /// Update attributes of an ssh_credential by ID**Required scopes:** `ssh-credentials:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

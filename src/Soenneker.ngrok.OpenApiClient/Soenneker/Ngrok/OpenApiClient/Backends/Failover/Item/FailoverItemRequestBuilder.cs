@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Failover.Item
         {
         }
         /// <summary>
-        /// Delete a Failover backend by ID.
+        /// Delete a Failover backend by ID.**Required scopes:** `endpoints:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Failover.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update Failover backend by ID
+        /// Update Failover backend by ID**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Failover.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a Failover backend by ID.
+        /// Delete a Failover backend by ID.**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Failover.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update Failover backend by ID
+        /// Update Failover backend by ID**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

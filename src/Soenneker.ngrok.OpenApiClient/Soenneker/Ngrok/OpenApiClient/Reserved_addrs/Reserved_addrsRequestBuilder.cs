@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs
         {
         }
         /// <summary>
-        /// List all reserved addresses on this account.
+        /// List all reserved addresses on this account.**Required scopes:** `tcp-addrs:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddrList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddrList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddrList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new reserved address.
+        /// Create a new reserved address.**Required scopes:** `tcp-addrs:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all reserved addresses on this account.
+        /// List all reserved addresses on this account.**Required scopes:** `tcp-addrs:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs
             return requestInfo;
         }
         /// <summary>
-        /// Create a new reserved address.
+        /// Create a new reserved address.**Required scopes:** `tcp-addrs:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs
             return new global::Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Reserved_addrsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all reserved addresses on this account.
+        /// List all reserved addresses on this account.**Required scopes:** `tcp-addrs:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Reserved_addrsRequestBuilderGetQueryParameters 

@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Item
         {
         }
         /// <summary>
-        /// Delete an SSH Host Certificate
+        /// Delete an SSH Host Certificate**Required scopes:** `ssh-host-certificates:read`, `ssh-host-certificates:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get detailed information about an SSH Host Certificate
+        /// Get detailed information about an SSH Host Certificate**Required scopes:** `ssh-host-certificates:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an SSH Host Certificate
+        /// Update an SSH Host Certificate**Required scopes:** `ssh-host-certificates:read`, `ssh-host-certificates:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshHostCertificate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an SSH Host Certificate
+        /// Delete an SSH Host Certificate**Required scopes:** `ssh-host-certificates:read`, `ssh-host-certificates:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -123,7 +123,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get detailed information about an SSH Host Certificate
+        /// Get detailed information about an SSH Host Certificate**Required scopes:** `ssh-host-certificates:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_host_certificates.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an SSH Host Certificate
+        /// Update an SSH Host Certificate**Required scopes:** `ssh-host-certificates:read`, `ssh-host-certificates:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

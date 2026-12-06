@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users
         {
         }
         /// <summary>
-        /// List all bot users in this account.
+        /// List all bot users in this account.**Required scopes:** `service-users:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.BotUserList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.BotUserList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.BotUserList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new bot user
+        /// Create a new bot user**Required scopes:** `service-users:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.BotUser"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.BotUser>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.BotUser.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all bot users in this account.
+        /// List all bot users in this account.**Required scopes:** `service-users:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users
             return requestInfo;
         }
         /// <summary>
-        /// Create a new bot user
+        /// Create a new bot user**Required scopes:** `service-users:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users
             return new global::Soenneker.Ngrok.OpenApiClient.Bot_users.Bot_usersRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all bot users in this account.
+        /// List all bot users in this account.**Required scopes:** `service-users:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Bot_usersRequestBuilderGetQueryParameters 

@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions
         {
         }
         /// <summary>
-        /// List this Account&apos;s Event Subscriptions.
+        /// List this Account&apos;s Event Subscriptions.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscriptionList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscriptionList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscriptionList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create an Event Subscription.
+        /// Create an Event Subscription.**Required scopes:** `events:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List this Account&apos;s Event Subscriptions.
+        /// List this Account&apos;s Event Subscriptions.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions
             return requestInfo;
         }
         /// <summary>
-        /// Create an Event Subscription.
+        /// Create an Event Subscription.**Required scopes:** `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions
             return new global::Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Event_subscriptionsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List this Account&apos;s Event Subscriptions.
+        /// List this Account&apos;s Event Subscriptions.**Required scopes:** `events:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Event_subscriptionsRequestBuilderGetQueryParameters 

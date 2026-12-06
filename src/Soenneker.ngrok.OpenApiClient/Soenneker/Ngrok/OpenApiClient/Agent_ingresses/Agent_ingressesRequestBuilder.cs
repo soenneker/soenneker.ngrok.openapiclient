@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Agent_ingresses
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.AgentIngressList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.AgentIngressList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new Agent Ingress. The ngrok agent can be configured to connect to ngrok via the new set of addresses on the returned Agent Ingress.
+        /// Create a new Agent Ingress. The ngrok agent can be configured to connect to ngrok via the new set of addresses on the returned Agent Ingress.**Required scopes:** `agent-ingresses:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.AgentIngress"/></returns>
         /// <param name="body">The request body</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Agent_ingresses
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Agent Ingress. The ngrok agent can be configured to connect to ngrok via the new set of addresses on the returned Agent Ingress.
+        /// Create a new Agent Ingress. The ngrok agent can be configured to connect to ngrok via the new set of addresses on the returned Agent Ingress.**Required scopes:** `agent-ingresses:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

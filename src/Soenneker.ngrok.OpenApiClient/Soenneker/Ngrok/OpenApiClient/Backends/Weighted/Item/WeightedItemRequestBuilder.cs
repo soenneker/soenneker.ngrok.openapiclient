@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Weighted.Item
         {
         }
         /// <summary>
-        /// Delete a Weighted backend by ID.
+        /// Delete a Weighted backend by ID.**Required scopes:** `endpoints:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Weighted.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update Weighted backend by ID
+        /// Update Weighted backend by ID**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Weighted.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackend>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackend.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a Weighted backend by ID.
+        /// Delete a Weighted backend by ID.**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Weighted.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update Weighted backend by ID
+        /// Update Weighted backend by ID**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

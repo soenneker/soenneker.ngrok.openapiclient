@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Weighted
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackendList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackendList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new Weighted backend
+        /// Create a new Weighted backend**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.WeightedBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Weighted
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Weighted backend
+        /// Create a new Weighted backend**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

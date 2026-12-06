@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Failover
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackendList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackendList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new Failover backend
+        /// Create a new Failover backend**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.FailoverBackend"/></returns>
         /// <param name="body">The request body</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Backends.Failover
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Failover backend
+        /// Create a new Failover backend**Required scopes:** `endpoints:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

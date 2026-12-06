@@ -40,7 +40,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item
         {
         }
         /// <summary>
-        /// Delete an Event Subscription.
+        /// Delete an Event Subscription.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -62,7 +62,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get an Event Subscription by ID.
+        /// Get an Event Subscription by ID.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -85,7 +85,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an Event Subscription.
+        /// Update an Event Subscription.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription"/></returns>
         /// <param name="body">The request body</param>
@@ -110,7 +110,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EventSubscription.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an Event Subscription.
+        /// Delete an Event Subscription.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -129,7 +129,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get an Event Subscription by ID.
+        /// Get an Event Subscription by ID.**Required scopes:** `events:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -148,7 +148,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Event_subscriptions.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an Event Subscription.
+        /// Update an Event Subscription.**Required scopes:** `events:read`, `events:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

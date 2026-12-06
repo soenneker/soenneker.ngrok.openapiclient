@@ -34,7 +34,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Item
         {
         }
         /// <summary>
-        /// Delete a reserved address.
+        /// Delete a reserved address.**Required scopes:** `tcp-addrs:read`, `tcp-addrs:write`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -56,7 +56,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the details of a reserved address.
+        /// Get the details of a reserved address.**Required scopes:** `tcp-addrs:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update the attributes of a reserved address.
+        /// Update the attributes of a reserved address.**Required scopes:** `tcp-addrs:read`, `tcp-addrs:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr"/></returns>
         /// <param name="body">The request body</param>
@@ -104,7 +104,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedAddr.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a reserved address.
+        /// Delete a reserved address.**Required scopes:** `tcp-addrs:read`, `tcp-addrs:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -123,7 +123,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get the details of a reserved address.
+        /// Get the details of a reserved address.**Required scopes:** `tcp-addrs:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_addrs.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update the attributes of a reserved address.
+        /// Update the attributes of a reserved address.**Required scopes:** `tcp-addrs:read`, `tcp-addrs:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

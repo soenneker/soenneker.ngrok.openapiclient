@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints
         {
         }
         /// <summary>
-        /// List all active endpoints on the account
+        /// List all active endpoints on the account**Required scopes:** `endpoints:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.EndpointList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.EndpointList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.EndpointList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create an endpoint, currently available only for Cloud Endpoints
+        /// Create an endpoint, currently available only for Cloud Endpoints**Required scopes:** `endpoints:write`, and `domains:write` when ngrok must reserve a new domain for a public HTTP, HTTPS, or TLS endpoint, because no domain or wildcard reservation on the account covers the hostname
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.Endpoint.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all active endpoints on the account
+        /// List all active endpoints on the account**Required scopes:** `endpoints:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints
             return requestInfo;
         }
         /// <summary>
-        /// Create an endpoint, currently available only for Cloud Endpoints
+        /// Create an endpoint, currently available only for Cloud Endpoints**Required scopes:** `endpoints:write`, and `domains:write` when ngrok must reserve a new domain for a public HTTP, HTTPS, or TLS endpoint, because no domain or wildcard reservation on the account covers the hostname
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Endpoints
             return new global::Soenneker.Ngrok.OpenApiClient.Endpoints.EndpointsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all active endpoints on the account
+        /// List all active endpoints on the account**Required scopes:** `endpoints:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EndpointsRequestBuilderGetQueryParameters 

@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions
         {
         }
         /// <summary>
-        /// List all online tunnel sessions running on this account.
+        /// List all online tunnel sessions running on this account.**Required scopes:** `tunnel-sessions:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.TunnelSessionList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.TunnelSessionList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.TunnelSessionList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all online tunnel sessions running on this account.
+        /// List all online tunnel sessions running on this account.**Required scopes:** `tunnel-sessions:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -98,7 +98,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Tunnel_sessions
             return new global::Soenneker.Ngrok.OpenApiClient.Tunnel_sessions.Tunnel_sessionsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all online tunnel sessions running on this account.
+        /// List all online tunnel sessions running on this account.**Required scopes:** `tunnel-sessions:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Tunnel_sessionsRequestBuilderGetQueryParameters 

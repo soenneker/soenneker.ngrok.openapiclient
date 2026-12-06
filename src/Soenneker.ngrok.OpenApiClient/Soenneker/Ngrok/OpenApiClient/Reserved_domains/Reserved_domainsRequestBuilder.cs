@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains
         {
         }
         /// <summary>
-        /// List all reserved domains on this account.
+        /// List all reserved domains on this account.**Required scopes:** `domains:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomainList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomainList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomainList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new reserved domain.
+        /// Create a new reserved domain.**Required scopes:** `domains:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.ReservedDomain.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all reserved domains on this account.
+        /// List all reserved domains on this account.**Required scopes:** `domains:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains
             return requestInfo;
         }
         /// <summary>
-        /// Create a new reserved domain.
+        /// Create a new reserved domain.**Required scopes:** `domains:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Reserved_domains
             return new global::Soenneker.Ngrok.OpenApiClient.Reserved_domains.Reserved_domainsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all reserved domains on this account.
+        /// List all reserved domains on this account.**Required scopes:** `domains:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Reserved_domainsRequestBuilderGetQueryParameters 

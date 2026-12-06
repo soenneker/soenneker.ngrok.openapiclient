@@ -79,7 +79,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.BotUser>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.BotUser.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update attributes of a bot user by ID.
+        /// Update attributes of a bot user by ID.**Required scopes:** `service-users:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.BotUser"/></returns>
         /// <param name="body">The request body</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Bot_users.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update attributes of a bot user by ID.
+        /// Update attributes of a bot user by ID.**Required scopes:** `service-users:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

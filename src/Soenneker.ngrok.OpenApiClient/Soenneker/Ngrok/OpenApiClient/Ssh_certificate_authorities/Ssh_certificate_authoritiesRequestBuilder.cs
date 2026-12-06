@@ -47,7 +47,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_certificate_authorities
         {
         }
         /// <summary>
-        /// List all SSH Certificate Authorities on this account
+        /// List all SSH Certificate Authorities on this account**Required scopes:** `ssh-certificate-authorities:read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshCertificateAuthorityList"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_certificate_authorities
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshCertificateAuthorityList>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshCertificateAuthorityList.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Create a new SSH Certificate Authority
+        /// Create a new SSH Certificate Authority**Required scopes:** `ssh-certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Ngrok.OpenApiClient.Models.SshCertificateAuthority"/></returns>
         /// <param name="body">The request body</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_certificate_authorities
             return await RequestAdapter.SendAsync<global::Soenneker.Ngrok.OpenApiClient.Models.SshCertificateAuthority>(requestInfo, global::Soenneker.Ngrok.OpenApiClient.Models.SshCertificateAuthority.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List all SSH Certificate Authorities on this account
+        /// List all SSH Certificate Authorities on this account**Required scopes:** `ssh-certificate-authorities:read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_certificate_authorities
             return requestInfo;
         }
         /// <summary>
-        /// Create a new SSH Certificate Authority
+        /// Create a new SSH Certificate Authority**Required scopes:** `ssh-certificate-authorities:write`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -145,7 +145,7 @@ namespace Soenneker.Ngrok.OpenApiClient.Ssh_certificate_authorities
             return new global::Soenneker.Ngrok.OpenApiClient.Ssh_certificate_authorities.Ssh_certificate_authoritiesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List all SSH Certificate Authorities on this account
+        /// List all SSH Certificate Authorities on this account**Required scopes:** `ssh-certificate-authorities:read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Ssh_certificate_authoritiesRequestBuilderGetQueryParameters 
