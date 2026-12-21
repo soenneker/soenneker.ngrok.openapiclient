@@ -226,7 +226,7 @@
           "PersonalAccessTokens"
         ],
         "summary": "Delete",
-        "description": "Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request.\n\n**Required scopes:** \u0060credentials:write\u0060\n",
+        "description": "Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request. Agents that connected with the token disconnect when it stops working, and they cannot reconnect with it.\n\n**Required scopes:** \u0060credentials:write\u0060\n",
         "operationId": "PersonalAccessTokensDelete",
         "parameters": [
           {
@@ -244,7 +244,7 @@
         ],
         "responses": {
           "204": {
-            "description": "Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request.\n"
+            "description": "Delete an access token by ID. The token stops working within about two minutes and disappears from Get/List, but is not permanently removed -- it may be restored by an ngrok operator as part of a support request. Agents that connected with the token disconnect when it stops working, and they cannot reconnect with it.\n"
           },
           "4XX": {
             "$ref": "#/components/responses/Error"
@@ -360,7 +360,7 @@
           "PersonalAccessTokens"
         ],
         "summary": "Revoke",
-        "description": "Revoke an access token by ID. The token stops working within about two minutes. Unlike Delete, a revoked token remains visible in Get/List responses.\n\n**Required scopes:** \u0060credentials:write\u0060\n",
+        "description": "Revoke an access token by ID. The token stops working within about two minutes. Unlike Delete, a revoked token remains visible in Get/List responses. Agents that connected with the token disconnect when it stops working, and they cannot reconnect with it.\n\n**Required scopes:** \u0060credentials:write\u0060\n",
         "operationId": "PersonalAccessTokensRevoke",
         "parameters": [
           {
@@ -387,7 +387,7 @@
         },
         "responses": {
           "204": {
-            "description": "Revoke an access token by ID. The token stops working within about two minutes. Unlike Delete, a revoked token remains visible in Get/List responses.\n"
+            "description": "Revoke an access token by ID. The token stops working within about two minutes. Unlike Delete, a revoked token remains visible in Get/List responses. Agents that connected with the token disconnect when it stops working, and they cannot reconnect with it.\n"
           },
           "4XX": {
             "$ref": "#/components/responses/Error"
@@ -11892,6 +11892,13 @@
               "type": "string"
             },
             "description": "scopes this token can use, for example \u0060[\u0022endpoints:read\u0022]\u0060. Each must be a scope you can grant.\n"
+          },
+          "acl": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "optional rules that limit what this token can reach. \u0060bind:\u0060 rules limit the endpoints its agent can start. \u0060traffic_policy:deny\u0060 stops its agent from setting a traffic policy. The acl doesn\u0027t limit the API calls the token\u0027s scopes allow.\n"
           }
         }
       },
@@ -11932,6 +11939,13 @@
               "type": "string"
             },
             "description": "scopes this token was granted. Effective access is also limited by the owner\u0027s current role.\n"
+          },
+          "acl": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "rules that limit what this token can reach. Empty if the token has no acl.\n"
           }
         }
       },
